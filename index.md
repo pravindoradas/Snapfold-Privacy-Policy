@@ -1,41 +1,43 @@
 # Privacy Policy for Snapfold
 
-**Effective Date:** December 26, 2026
+Effective Date: December 30, 2026
 
-Welcome to Snapfold! We built this app to make capturing and organizing your screenshots as fast and seamless as possible. Your privacy is our absolute priority.
+Welcome to Snapfold! We built this app to help you capture and organize your screenshots quickly and easily.
 
-Our privacy philosophy is simple: **What happens on your device, stays on your device. We do not want your data, and we do not collect it.**
+### 1. Local Screenshot Processing & Storage
+All screenshots you capture, organize, bookmark, or import are processed and stored locally on your device. We do not operate our own backend servers, and we never upload, view, or transmit your screenshots or screen content off your device.
 
-### 1. 100% Offline & Local Operation
-Snapfold is designed to function entirely locally on your smartphone. We do not own external servers, we do not require an internet connection to capture your screen, and we never transmit your photos, screen content, or personal information anywhere.
+### 2. Why We Need Android Permissions
+- **Screen Capture (MediaProjection API):** Used only to capture a snapshot of your screen when you tap the capture action. The app does not continuously record or monitor your screen.
+- **Display Over Other Apps (System Alert Window):** Used to display the floating capture widget so you can take screenshots from within any app.
+- **Notifications (POST_NOTIFICATIONS):** Used to keep the foreground capture service running reliably and show capture status notifications.
+- **Internet & Network Access:** Used solely by third-party advertising services (Google AdMob) and consent management (Google User Messaging Platform) to load ads and manage privacy preferences.
 
-### 2. What Information Do We Collect?
-**Absolutely None.**
+### 3. Third-Party Advertising & Data Collection (Google AdMob)
+While Snapfold itself does not collect or store your personal data or screenshots, the app displays ads powered by **Google AdMob** (and uses Google's User Messaging Platform for consent management where required).
 
-- We do **not** collect, view, or store the screenshots you take.
-- We do **not** track or record your background screen activity.
-- We do **not** collect personal identifiers, browsing history, or device IDs.
+To serve ads, measure performance, and prevent fraud, Google AdMob may automatically collect and share the following data types (encrypted in transit via TLS):
+- **Location (Approximate location):** Derived from your device's IP address.
+- **App activity (App interactions):** Such as app launches, taps, and ad interactions.
+- **App info and performance (Crash logs & Diagnostics):** App/SDK performance metrics such as crash logs, launch time, hang rate, and energy usage.
+- **Device or other IDs:** Android Advertising ID, App Set ID, and related identifiers.
 
-### 3. Why We Need Specific Android Permissions
-To provide a smooth screenshot experience, Snapfold requests a few necessary system permissions. Here is exactly why we need them:
+You can reset or delete your Android Advertising ID at any time in your device's **Settings → Privacy / Google → Ads**, and you can review your ad privacy choices inside Snapfold's **Settings** when available in your region.
 
-- **Screen Capture (MediaProjection API):** This is the core engine of the app. It is used strictly to take a snapshot of your screen when you press the capture action. The app does not record video or monitor your screen continuously.
-- **Display Over Other Apps (System Alert Window):** This allows our floating widget (the shutter and folder buttons) to stay visible on your screen, so you can take screenshots from within any app.
-- **Storage Access (Read/Write Media Images):** Used exclusively to save your newly captured screenshots directly into your selected folders, display them in the app's gallery, and generate local exports.
-- **Notifications:** Used to keep the app's capture service running smoothly in the background and to inform you that the screenshot panel is currently active.
+For more information on how Google handles data, please review Google's Privacy Policy:
+https://policies.google.com/privacy
+And how Google uses information from apps that use its services:
+https://policies.google.com/technologies/partner-sites
 
-### 4. Data Security, Storage & Sharing
-Because Snapfold does not upload your data to any cloud or external server, the security of your screenshots is protected by your own device. When you delete a screenshot or folder within the app, it is managed directly through your phone's native file system.
+### 4. Exporting & Sharing
+When you choose to export or share screenshots (as images, PDF, or ZIP), the files are handed off directly to the app or service you choose on your device.
 
-When you choose to export or share screenshots (for example as images, ZIP, or PDF), the files are handed off directly to the target app or service you select and remain under your control.
-
-### 5. Third-Party Tracking & Ads
-Snapfold respects your digital boundaries. We do not use hidden third-party analytics trackers, background data harvesters, or spyware. Unless explicitly stated in a future release's Google Play Data Safety declaration, Snapfold does not use third-party behavioral ad tracking. Your usage remains private.
+### 5. Data Retention & Deletion
+Because Snapfold does not require user accounts and stores screenshots locally, deleting screenshots or folders inside the app removes them from your device storage. Data collected by Google AdMob is governed by Google's own retention and privacy policies.
 
 ### 6. Changes to This Privacy Policy
-If we ever introduce new features in the future (such as advertising or analytics SDKs) that change how your data might be handled, we will update this policy and our Play Console Data Safety declaration before rollout and transparently notify you within the app.
+We may update this Privacy Policy from time to time if app features or third-party SDKs change. Updates will be posted on this page with an updated effective date.
 
 ### 7. Contact Us
-If you have any questions, feedback, or concerns regarding your privacy while using Snapfold, please feel free to reach out directly:
-
+If you have any questions about this Privacy Policy, contact us at:
 **Email:** jjnpravin@gmail.com
