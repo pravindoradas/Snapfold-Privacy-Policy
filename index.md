@@ -1,6 +1,6 @@
 # Privacy Policy for Snapfold
 
-Effective Date: December 30, 2026
+Effective Date: December 31, 2026
 
 Welcome to Snapfold! We built this app to help you capture and organize your screenshots quickly and easily.
 
@@ -16,7 +16,7 @@ All screenshots you capture, organize, bookmark, or import are processed and sto
 ### 3. Third-Party Advertising & Data Collection (Google AdMob)
 While Snapfold itself does not collect or store your personal data or screenshots, the app displays ads powered by **Google AdMob** (and uses Google's User Messaging Platform for consent management where required).
 
-To serve ads, measure performance, and prevent fraud, Google AdMob may automatically collect and share the following data types (encrypted in transit via TLS):
+To serve ads, measure analytics and performance, and prevent fraud and security issues, Google AdMob may automatically collect and share the following data types (encrypted in transit via TLS):
 - **Location (Approximate location):** Derived from your device's IP address.
 - **App activity (App interactions):** Such as app launches, taps, and ad interactions.
 - **App info and performance (Crash logs & Diagnostics):** App/SDK performance metrics such as crash logs, launch time, hang rate, and energy usage.
@@ -33,7 +33,14 @@ https://policies.google.com/technologies/partner-sites
 When you choose to export or share screenshots (as images, PDF, or ZIP), the files are handed off directly to the app or service you choose on your device.
 
 ### 5. Data Retention & Deletion
-Because Snapfold does not require user accounts and stores screenshots locally, deleting screenshots or folders inside the app removes them from your device storage. Data collected by Google AdMob is governed by Google's own retention and privacy policies.
+Because Snapfold does not require user accounts and stores screenshots locally on your device, deleting screenshots or folders inside the app (or from `Pictures/Snapfold/` in your file manager) permanently removes them from your device storage.
+
+Data collected by **Google AdMob** is governed by Google's own retention and privacy policies. You can manage, reset, or delete advertising data directly by:
+- Resetting or deleting your **Android Advertising ID** in device **Settings → Privacy / Google → Ads**.
+- Updating your ad consent choices inside Snapfold's **Settings → Ad Privacy Options** (when available in your region).
+- Reviewing Google's privacy controls at https://policies.google.com/privacy.
+
+To submit a privacy question or request assistance with data deletion, email **jjnpravin@gmail.com**. Because Snapfold does not operate backend servers or store user account/personal data on our own servers, we do not hold copies of your screenshots or server-side AdMob profiles, and we will guide you on deleting any locally stored or third-party advertising data.
 
 ### 6. Changes to This Privacy Policy
 We may update this Privacy Policy from time to time if app features or third-party SDKs change. Updates will be posted on this page with an updated effective date.
